@@ -1,0 +1,17 @@
+{
+  "_id": "L812",
+  "memberId": "M305",
+  "copyId": "C720",
+  "titleAtIssue": "The Hobbit",
+  "issued": {
+    "$date": "2026-12-12T09:00:00Z"
+  },
+  "terms": {
+    "days": 14,
+    "maxRenewals": 1
+  },
+  "due": {
+    "$date": "2026-12-26T09:00:00Z"
+  },
+  "state": "active"
+}
